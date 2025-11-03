@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VoyaghHomes — Demo Header</title>
+
+  <!-- ✅ Your main stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- ✅ Reliable Font Awesome CDN -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  >
+
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+ />
+
+  <!-- ✅ Optional: preconnect hints for faster font/icon loading -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <!-- Logo (image link -> home) -->
+      <a class="logo" href="#home" aria-label="VoyaghHomes - Home">
+        <!-- Replace src with your real logo path -->
+        <img src="assets/navbar_logo.png" alt="VoyaghHomes Logo" class="logo-img">
+        <!-- If you still want the brand-text next to logo image, uncomment: -->
+        <!-- <span class="brand-text">voyaghhomes</span> -->
+      </a>
+
+      <!-- Right actions: socials, phone, hamburger -->
+      <div class="header-actions">
+        <div class="socials" aria-hidden="false">
+          <a class="icon" href="#" title="Facebook" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 5 3.66 9.15 8.44 9.95v-7.05H8.05v-2.9h2.24V9.41c0-2.22 1.32-3.44 3.34-3.44.97 0 1.98.17 1.98.17v2.18h-1.12c-1.11 0-1.46.69-1.46 1.4v1.68h2.5l-.4 2.9h-2.1V22c4.78-.8 8.44-4.95 8.44-9.93Z" fill="#fff"/></svg>
+          </a>
+          <a class="icon" href="#" title="Instagram" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9zm5.5-3a1 1 0 1 0 0 2 1 1 0 0 0 0-2z" fill="#fff"/></svg>
+          </a>
+          <a class="icon" href="#" title="YouTube" aria-label="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M23 7.5s-.2-1.7-.8-2.5c-.7-.9-1.6-1-2-1.1C16.7 3.5 12 3.5 12 3.5h0s-4.7 0-8.2.5c-.4.1-1.3.2-2 1.1C1.2 5.8 1 7.5 1 7.5S1 9.4 1.1 11.3c.1 1.9.4 3.8.4 3.8s.2 1.7.8 2.5c.7.9 1.7 1 2.1 1.1 1.6.2 6.9.5 6.9.5s4.7-.1 8.2-.6c.4-.1 1.3-.2 2-1.1.6-.8.8-2.5.8-2.5s.3-1.9.4-3.8c.1-1.9.1-3.8.1-3.8zM9.8 15.2V8.8L15.5 12l-5.7 3.2z" fill="#fff"/></svg>
+          </a>
+        </div>
+
+        <div class="phone">
+          <a href="tel:+0288829111">(<strong>02</strong>) 8882 9111</a>
+        </div>
+
+        <!-- Hamburger with label -->
+        <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span class="hamburger-icon" aria-hidden="true">
+            <svg width="18" height="14" viewBox="0 0 24 18" fill="none"><rect y="0" width="24" height="2" rx="1" fill="#fff"/><rect y="8" width="24" height="2" rx="1" fill="#fff"/><rect y="16" width="24" height="2" rx="1" fill="#fff"/></svg>
+          </span>
+          <span class="menu-label">MENU</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Full-screen overlay menu -->
+    <div id="overlay" class="menu-overlay" aria-hidden="true" role="dialog" aria-modal="true">
+      <button id="closeOverlay" class="overlay-close" aria-label="Close menu">✕</button>
+
+      <div class="overlay-content">
+        <ul class="overlay-list" role="menu">
+          <li><a href="#home" role="menuitem">Home</a></li>
+          <li><a href="#about" role="menuitem">About Us</a></li>
+
+          <li class="overlay-has-sub">
+            <button class="overlay-sub-toggle" aria-expanded="false">Services ▾</button>
+            <ul class="overlay-submenu">
+              <li><a href="#service1" role="menuitem">Custom Home Design</a></li>
+              <li><a href="#service2" role="menuitem">Multi Unit Development</a></li>
+              <li><a href="#service3" role="menuitem">Knock Down Rebuild</a></li>
+              <li><a href="#service4" role="menuitem">Bring Your Own Designs</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#portfolio" role="menuitem">Portfolio</a></li>
+          <li><a href="#contact" role="menuitem">Contact Us</a></li>
+        </ul>
+
+        <div class="overlay-meta">
+          <div class="overlay-socials">
+            <a href="#" title="Facebook" aria-label="Facebook" class="icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 5 3.66 9.15 8.44 9.95v-7.05H8.05v-2.9h2.24V9.41c0-2.22 1.32-3.44 3.34-3.44.97 0 1.98.17 1.98.17v2.18h-1.12c-1.11 0-1.46.69-1.46 1.4v1.68h2.5l-.4 2.9h-2.1V22c4.78-.8 8.44-4.95 8.44-9.93Z" fill="#fff"/>
+              </svg>
+            </a>
+            <a href="#" title="Instagram" aria-label="Instagram" class="icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9zm5.5-3a1 1 0 1 0 0 2 1 1 0 0 0 0-2z" fill="#fff"/>
+              </svg>
+            </a>
+            <a href="#" title="YouTube" aria-label="YouTube" class="icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M23 7.5s-.2-1.7-.8-2.5c-.7-.9-1.6-1-2-1.1C16.7 3.5 12 3.5 12 3.5s-4.7 0-8.2.5c-.4.1-1.3.2-2 1.1C1.2 5.8 1 7.5 1 7.5S1 9.4 1.1 11.3c.1 1.9.4 3.8.4 3.8s.2 1.7.8 2.5c.7.9 1.7 1 2.1 1.1 1.6.2 6.9.5 6.9.5s4.7-.1 8.2-.6c.4-.1 1.3-.2 2-1.1.6-.8.8-2.5.8-2.5s.3-1.9.4-3.8c.1-1.9.1-3.8.1-3.8zM9.8 15.2V8.8L15.5 12l-5.7 3.2z" fill="#fff"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="overlay-phone">
+            Call us: <a href="tel:+0288829111">(<strong>02</strong>) 8882 9111</a>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner Slider -->
+  <section class="hero-slider">
+    <div class="slide active">
+      <img src="assets/herobanner1.jpg" alt="Modern home exterior" />
+    </div>
+    <div class="slide">
+      <img src="assets/herobanner2.jpg" alt="Luxury home interior" />
+    </div>
+    <div class="slide">
+      <img src="assets/herobanner3.jpg" alt="Custom home build" />
+    </div>
+
+    <div class="hero-text">
+      <h1>Design. Build. Live. <br>
+      Your Dream Home Awaits</h1>
+    </div>
+  </section>
+
+
+  <!-- ========================
+  HTML: Video + Description
+  Insert this under your hero slider (before other main content)
+  ======================== -->
+  <section class="video-section wrap" aria-labelledby="videoHeading">
+    <div class="video-grid">
+      <!-- Left: text -->
+      <div class="video-text fade-up">
+        <h2 id="videoHeading" class="hero-subhead">
+          Voyagh Homes crafts inspired homes with exceptional finish and timeless vision.
+        </h2>
+
+        <p class="lead">
+          Voyagh Homes is a trusted Victorian builder since 2010, delivering tailored design solutions and impeccable execution. Our qualified team takes pride in clear communication, meticulous attention to detail and finishes that stand the test of time.
+        </p>
+
+        <p class="muted">
+          From initial concept through to handover, we combine expert building knowledge and refined workmanship to ensure every project is a high-quality home you’ll love living in.
+        </p>
+      </div>
+
+      <!-- Right: video thumbnail -->
+      <div class="video-thumb fade-up" aria-hidden="false">
+        <button class="play-btn" data-video="https://youtu.be/cGnpg5EcFwo?si=m661NvLT7FIYT-yc" aria-label="Play video: Voyagh Homes">
+          <img src="assets/thumbnail.jpg" alt="Voyagh Homes video thumbnail" />
+          <span class="play-circle" aria-hidden="true">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="12" fill="#b7202b" />
+              <path d="M10 8l6 4-6 4V8z" fill="#fff"/>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+
+<!-- Video Modal (placeable anywhere near the end of body) -->
+<div id="videoModal" class="video-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Video player">
+  <div class="video-modal-backdrop" id="videoBackdrop"></div>
+  <div class="video-modal-inner" role="document">
+    <button id="videoClose" class="video-close" aria-label="Close video">✕</button>
+    <div class="video-frame" id="videoFrame" aria-live="polite">
+      <!-- iframe injected by JS -->
+    </div>
+  </div>
+</div>
+
+<!-- stat section -->
+
+<section class="stats-section">
+  <div class="stats-grid">
+    <!-- Card 1 -->
+    <div class="stat-card">
+      <div class="stat-icon">
+        <i class="fas fa-helmet-safety"></i>
+      </div>
+      <h3>20+ Years</h3>
+      <p>Delivering high-quality homes built with care and craftsmanship.</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="stat-card">
+      <div class="stat-icon">
+        <i class="fas fa-building"></i>
+      </div>
+      <h3>250+ Projects</h3>
+      <p>Successfully completed across Victoria with precision and passion.</p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="stat-card">
+      <div class="stat-icon">
+        <i class="fas fa-house-user"></i>
+      </div>
+      <h3>22+ Ongoing</h3>
+      <p>Innovative homes currently under construction for our valued clients.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Service section -->
+
+<section class="services-section">
+  <h1 class="services-title">Our Services</h1>
+
+  <div class="services-grid">
+    <a href="services/custom-home-design.html" class="service-card" style="background-image: url('assets/herobanner1.jpg');">
+      <div class="service-overlay"></div>
+      <div class="service-content">
+        <h3>Custom Home Design</h3>
+        <p>Tailored solutions to match your vision and lifestyle.</p>
+      </div>
+    </a>
+
+    <a href="services/multi-unit-development.html" class="service-card" style="background-image: url('assets/herobanner2.jpg');">
+      <div class="service-overlay"></div>
+      <div class="service-content">
+        <h3>Multi-Unit Development</h3>
+        <p>Innovative dual occupancy and townhouse solutions.</p>
+      </div>
+    </a>
+
+    <a href="services/knock-down-rebuild.html" class="service-card" style="background-image: url('assets/herobanner3.jpg');">
+      <div class="service-overlay"></div>
+      <div class="service-content">
+        <h3>Knock Down Rebuild</h3>
+        <p>Rebuild your dream home exactly where you love living.</p>
+      </div>
+    </a>
+
+    <a href="services/bring-your-own-design.html" class="service-card" style="background-image: url('assets/herobanner1.jpg');">
+      <div class="service-overlay"></div>
+      <div class="service-content">
+        <h3>Bring Your Own Design</h3>
+        <p>Already have plans? We’ll bring them to life with precision.</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- gallery section -->
+
+<section class="gallery-section">
+  <div class="gallery-grid">
+    <!-- LEFT GRID -->
+    <div class="gallery-left">
+      <div class="fade-up">
+        <h2>Elegance & Style</h2>
+        <p>
+          Voyagh Homes crafts inspired living spaces defined by exceptional quality and visionary design.
+          Since 2010, we’ve earned the trust of families across Victoria through our dedication to
+          personal design solutions, meticulous attention to detail, and a commitment to superior workmanship.
+          Each home we create reflects the care, expertise, and passion that define the Voyagh name.
+        </p>
+      </div>
+    </div>
+
+    <!-- RIGHT GRID -->
+    <div class="gallery-right">
+      <div class="fade-up">
+        <h2>Build with Confidence</h2>
+        <p>
+          Voyagh Homes offers an innovative range of design and construction solutions tailored to your
+          lifestyle and vision. Explore our gallery to experience the craftsmanship and attention to detail
+          that breathe life into every room. With a legacy built on experience and integrity,
+          our expert team ensures your new home embodies elegance, comfort, and lasting value —
+          that’s why so many choose to build with Voyagh Homes.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- gallaery image carosal  -->
+
+<section class="project-carousel">
+  <a href="gallery.html" class="carousel-btn">View Our Project Gallery</a>
+
+  <div class="carousel-wrapper">
+    <div class="carousel-track">
+      <!-- Repeat images for smooth infinite loop -->
+      <img src="assets/herobanner1.jpg" alt="Voyagh project 1">
+      <img src="assets/herobanner2.jpg" alt="Voyagh project 2">
+      <img src="assets/herobanner3.jpg" alt="Voyagh project 3">
+      <img src="assets/herobanner1.jpg" alt="Voyagh project 4">
+      <img src="assets/herobanner2.jpg" alt="Voyagh project 5">
+      <img src="assets/herobanner3.jpg" alt="Voyagh project 6">
+
+      <!-- Duplicate set for seamless looping -->
+      <img src="images/project1.jpg" alt="Voyagh project 1 duplicate">
+      <img src="images/project2.jpg" alt="Voyagh project 2 duplicate">
+      <img src="images/project3.jpg" alt="Voyagh project 3 duplicate">
+      <img src="images/project4.jpg" alt="Voyagh project 4 duplicate">
+      <img src="images/project5.jpg" alt="Voyagh project 5 duplicate">
+      <img src="images/project6.jpg" alt="Voyagh project 6 duplicate">
+    </div>
+  </div>
+</section>
+
+
+<!-- Testimonial section -->
+
+<section class="testimonial-section">
+  <div class="testimonial-overlay"></div>
+  <div class="testimonial-container">
+    <h2 class="testimonial-heading">What our clients say</h2>
+
+    <div class="testimonial-carousel">
+      <button class="carousel-arrow prev" aria-label="Previous testimonial">❮</button>
+
+      <div class="testimonial-slide active">
+        <p class="testimonial-text">
+          “Voyagh Homes worked with us to design the perfect home. They truly listened to our needs and offered thoughtful design advice. Our home is filled with natural light, detail, and quality craftsmanship that exceeded our expectations.”
+        </p>
+        <p class="testimonial-author">— Sarah & James, Brighton</p>
+      </div>
+
+      <div class="testimonial-slide">
+        <p class="testimonial-text">
+          “We loved how professional and transparent the team was throughout the process. Voyagh Homes turned our vision into a reality, blending elegance with functionality beautifully.”
+        </p>
+        <p class="testimonial-author">— David & Claire, Glen Waverley</p>
+      </div>
+
+      <div class="testimonial-slide">
+        <p class="testimonial-text">
+          “Their attention to detail and commitment to quality stood out from day one. Our home was delivered on time and the finish is simply stunning.”
+        </p>
+        <p class="testimonial-author">— Andrew & Melissa, Hawthorn</p>
+      </div>
+
+      <button class="carousel-arrow next" aria-label="Next testimonial">❯</button>
+    </div>
+  </div>
+</section>
+
+<!-- Footer section -->
+
+<footer class="site-footer">
+  <div class="footer-content">
+    <!-- Left: Logo -->
+    <div class="footer-logo">
+      <img src="assets/footer_logo.png" alt="Voyagh Homes Logo" />
+    </div>
+
+    <!-- Center: Navigation Links -->
+    <nav class="footer-nav">
+      <a href="about.html">About Us</a>
+      <span>|</span>
+      <a href="services.html">Services</a>
+      <span>|</span>
+      <a href="portfolio.html">Portfolio</a>
+      <span>|</span>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <!-- Social Icons -->
+    <div class="footer-social">
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <p class="footer-copy">
+      © 2025 Voyagh Homes Pty Ltd. All Rights Reserved.
+    </p>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
